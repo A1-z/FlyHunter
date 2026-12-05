@@ -7,8 +7,7 @@ from openai import OpenAI
 st.set_page_config(page_title="FlyHunter - 智能差旅管家", page_icon="✈️", layout="wide")
 
 # 初始化大模型 (使用你刚才调通的 Agnes AI)
-    client = OpenAI(api_key=st.secrets["AGNES_KEY"],base_url="https://apihub.agnes-ai.com/v1")
-)
+client = OpenAI(api_key=st.secrets["AGNES_KEY"],base_url="https://apihub.agnes-ai.com/v1")
 
 # --- 侧边栏：用户设定 ---
 with st.sidebar:
