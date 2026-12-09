@@ -1,2 +1,8 @@
-streamlit
-openai
+streamlit>=1.40
+openai>=1.40
+flask>=3.0
+requests>=2.31
+alipay-sdk-python>=3.7.1467
+cryptography>=42.0
+pycryptodome>=4.0
+qrcode>=7.4
