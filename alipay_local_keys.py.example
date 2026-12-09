@@ -1,0 +1,30 @@
+# -*- coding: utf-8 -*-
+"""本地兜底支付宝密钥模板。
+
+用法：复制本文件为 `alipay_local_keys.py`，填入真实密钥后保存。
+本模板不含任何真实凭据，可随代码提交。
+
+字段说明：
+  ALIPAY_APP_ID          应用 ID
+  ALIPAY_APP_PRIVATE_KEY 应用私钥（PKCS#1 / PKCS#8 PEM 均可，含头尾也行）
+  ALIPAY_PUBLIC_KEY      支付宝公钥（用于异步通知 / 回跳验签）
+  ALIPAY_SELLER_ID       收款方 PID，可留 None
+  USE_SANDBOX            True=沙箱网关；False=生产网关
+"""
+
+ALIPAY_APP_ID = "90210001xxxxxxxx"
+
+ALIPAY_APP_PRIVATE_KEY = """
+-----BEGIN PRIVATE KEY-----
+在这里粘贴应用私钥正文（保留 PEM 头尾也可以）
+-----END PRIVATE KEY-----
+"""
+
+ALIPAY_PUBLIC_KEY = """
+-----BEGIN PUBLIC KEY-----
+在这里粘贴支付宝公钥正文（保留 PEM 头尾也可以）
+-----END PUBLIC KEY-----
+"""
+
+ALIPAY_SELLER_ID = None
+USE_SANDBOX = True
