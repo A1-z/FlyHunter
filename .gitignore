@@ -1,0 +1,65 @@
+# ---------- 密钥与本地配置（禁止提交公开仓库） ----------
+alipay_local_keys.py
+.alipay-sandbox.json
+.streamlit/secrets.toml
+prod/
+钥匙.txt
+alipay_local_public_key.pem
+
+# ---------- 本地数据库 ----------
+*.db
+*.db-wal
+*.db-shm
+
+# ---------- Python 缓存 / 虚拟环境 ----------
+__pycache__/
+*.pyc
+.idea/
+.venv/
+venv/
+.env
+
+# ---------- 运行日志与临时产物 ----------
+*.log
+*.err
+_prod.out
+_prod.err
+_tunnel.log
+_tunnel.err
+lt.log
+lt.err
+lt_err.log
+serveo.log
+serveo_err.log
+tunnel.log
+tunnel2.log
+tunnel3.log
+tunnel3_err.log
+tunnel_new.log
+tunnel_new_err.log
+prod_out.log
+prod_err.log
+server.log
+pay_qr.png
+
+# ---------- 内部过程文档（含个人手机号 / 历史交易号，不公开） ----------
+SUBMIT_CHECKLIST.md
+
+# ---------- 临时脚本（本地探针 / 打包脚本，不交付） ----------
+_*.py
+_form.html
+pay.html
+
+# ---------- 本地运维保活脚本与日志（不交付） ----------
+*.ps1
+_keepalive.log
+_tunnel_named.log
+_prod.out
+
+# ---------- 大素材 / 发布物 ----------
+*.mp4
+*.pptx
+*.zip
+9d2931fe59c6ba702e8d94a5c323dbca.png
+图标.jpg
+icon.jpg
